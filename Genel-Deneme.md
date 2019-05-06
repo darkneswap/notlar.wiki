@@ -7,4 +7,5 @@
 ### Yazıcıların otomatik bulunmaması için
 
 `#apt-get remove avahi-daemon komutu ile servisi kaldırın.`
+
 `#systemctl disable cups-browsed.service komutu ile servisi iptal et. `
